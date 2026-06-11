@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1193 >>
+stream
+BT
+/F1 10 Tf
+12 TL
+50 780 Td
+(Aditya Engineering College - AI Use Policy) Tj T*
+(This policy governs student use of Generative AI tools in placements.) Tj T*
+T*
+(1. Classification of Student-AI Scenarios \(EU AI Act Risk Tiers\):) Tj T*
+(- AI resume editing: Limited Risk) Tj T*
+(- AI mock interviews: Minimal Risk) Tj T*
+(- AI job application essays: High-Risk) Tj T*
+(- AI-coded GitHub portfolio: High-Risk) Tj T*
+(- AI in internal grading: Unacceptable Risk) Tj T*
+(- AI-generated credentials/CGPA: Unacceptable Risk) Tj T*
+(- AI voice cloning: Unacceptable Risk) Tj T*
+(- AI skills self-assessment: Minimal Risk) Tj T*
+T*
+(2. Permitted Uses:) Tj T*
+(- Rewrite draft resume bullets for clarity & grammar.) Tj T*
+(- Simulate mock interviews for personal practice.) Tj T*
+(- Explain complex technical concepts in study mode.) Tj T*
+T*
+(3. Prohibited Uses:) Tj T*
+(- AI-generated project code without comprehension.) Tj T*
+(- AI-fabricated work experience or credentials.) Tj T*
+(- AI voice cloning or identity simulation.) Tj T*
+(- Altering academic scores or CGPA.) Tj T*
+T*
+(4. Enforcement:) Tj T*
+(Violations result in warning & portfolio re-defense or loss of placement support.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001486 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1556
+%%EOF
