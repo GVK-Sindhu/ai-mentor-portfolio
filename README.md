@@ -55,3 +55,21 @@ See details in [Day3_Verification.md](Day3_Verification.md).
 Drafted a comprehensive and enforceable AI usage policy for an engineering college placement cell, categorizing student scenarios into EU AI Act risk tiers (Unacceptable, High-risk, Limited, Minimal).
 - **Markdown policy:** [Day3_AI_Policy.md](Day3_AI_Policy.md)
 - **PDF policy:** [Day3_AI_Policy.pdf](Day3_AI_Policy.pdf) (1-page print-ready format)
+
+---
+
+## Day 4 — Productivity Sprint
+
+### Lab 4A: Research + Deck Sprint
+
+- **Company:** Tata Consultancy Services (TCS)
+- **Brief PDF:** [Day4_TCS_brief.pdf](Day4_TCS_brief.pdf) (2-page placement-prep brief with grounded citations)
+- **Deck PDF:** [Day4_TCS_deck.pdf](Day4_TCS_deck.pdf) (8-slide deck for placement preparation)
+- **Time:** 45 minutes (timeboxed)
+
+### Edit notes (3 lines)
+
+1. Gamma confabulated a "hiring 50,000 freshers in 2025" stat on slide 6. Source said 40,000. Edited.
+2. Slide 4 listed "Kubernetes" as a required skill — actually nice-to-have per the JD. Edited.
+3. Slide 1 (cover) — replaced Gamma's generic "Your Career Awaits" with a company-specific line.
+
