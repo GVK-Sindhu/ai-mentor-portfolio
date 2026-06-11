@@ -67,9 +67,21 @@ Drafted a comprehensive and enforceable AI usage policy for an engineering colle
 - **Deck PDF:** [Day4_TCS_deck.pdf](Day4_TCS_deck.pdf) (8-slide deck for placement preparation)
 - **Time:** 45 minutes (timeboxed)
 
-### Edit notes (3 lines)
+#### Edit notes (3 lines)
 
 1. Gamma confabulated a "hiring 50,000 freshers in 2025" stat on slide 6. Source said 40,000. Edited.
 2. Slide 4 listed "Kubernetes" as a required skill — actually nice-to-have per the JD. Edited.
 3. Slide 1 (cover) — replaced Gamma's generic "Your Career Awaits" with a company-specific line.
+
+---
+
+### Lab 4B: n8n Daily News Digest
+
+- ✅ Self-hosted n8n via Docker (configured using [n8n_docker-compose.yml](../n8n_docker-compose.yml))
+- ✅ Workflow: Schedule (7AM IST) → RSS Feed Read → Gemini Summariser → Gmail / Email SMTP
+- ✅ Workflow JSON committed: [Day4_NewsDigest.json](Day4_NewsDigest.json)
+- ✅ Test email screenshot below:
+
+![Test email screenshot](daily_digest_test_email.png)
+
 
